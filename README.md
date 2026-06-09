@@ -42,8 +42,15 @@ pytest --cov=main --cov-report=term-missing -v
 ```
 
 Comando único sugerido:
+
+Linux/macOS:
 ```bash
 docker-compose up -d db_test && pytest --cov=main -v
+```
+
+Windows PowerShell:
+```powershell
+docker-compose up -d db_test ; pytest --cov=main -v
 ```
 
 ## Isolamento dos testes
